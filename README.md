@@ -43,12 +43,12 @@ Veja os repositórios fixados abaixo. Os principais:
 - **AURA Suite** — robôs RPA para automação judicial, com design system próprio
 - **Bastão** — sistema de gestão de filas em Streamlit, em produção no TJMG
 - **Jira Analytics** — dashboards de aging e métricas executivas
+- **Análise de Cargos e Salários** — projeto de Data Science com pandas, storytelling de dados (em construção)
 
 ### Estudando agora
 
-- `pandas` — limpeza, groupby, análise exploratória
-- RAG, LLM, agentes — com foco em automação jurídica
-- Projeto em construção: **AURA Agent** — robô RPA com LLM integrado, capaz de ler petições, classificar processos e operar sistemas judiciais com linguagem natural
+- `pandas` — fundamentos (CSV, `describe`, filtros condicionais, `groupby`, `sort_values`) aplicados a um projeto de portfólio: **análise de cargos e salários**, com foco em storytelling de dados
+- RAG, LLM e agentes aplicados a automação jurídica — direção de longo prazo, unindo RPA com NLP sobre texto processual
 
 ### Contato
 
@@ -82,11 +82,19 @@ Currently transitioning to **Data Science**, studying from scratch in focused mo
 **Data:** Pandas · SQLite · Supabase  
 **Integrations:** Jira REST API · Google Sheets API · Google Apps Script
 
+### Featured projects
+
+Check the pinned repositories below. The main ones:
+
+- **AURA Suite** — RPA robots for judicial automation, with an in-house design system
+- **Bastão** — queue management system in Streamlit, in production at TJMG
+- **Jira Analytics** — aging dashboards and executive metrics
+- **Salary & Job-Title Analysis** — Data Science project with pandas, data storytelling (in progress)
+
 ### Currently learning
 
-- `pandas` — cleaning, groupby, EDA
-- RAG, LLM, agents — focused on legal automation
-- In progress: **AURA Agent** — RPA robot with integrated LLM, capable of reading petitions, classifying cases, and operating judicial systems with natural language
+- `pandas` — fundamentals (CSVs, `describe`, conditional filtering, `groupby`, `sort_values`) applied to a portfolio project: **salary & job-title analysis**, focused on data storytelling
+- RAG, LLM, and agents applied to legal automation — long-term direction, combining RPA with NLP over case text
 
 ### Contact
 
