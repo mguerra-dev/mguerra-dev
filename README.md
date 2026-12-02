@@ -1,6 +1,6 @@
 # Marcelo Guerra
 
-Engenheiro de dados e automação. Escuto as áreas, busco o dado na fonte, automatizo o que se repete e uso IA para ir mais longe.
+Engenheiro de dados e desenvolvedor fullstack. Escuto as áreas, busco o dado na fonte, automatizo o que se repete e uso IA para ir mais longe.
 
 **Portfólio completo: [mguerra-dev.github.io](https://mguerra-dev.github.io/)**
 
