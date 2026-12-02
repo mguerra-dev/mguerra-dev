@@ -1,12 +1,14 @@
 # Marcelo Guerra
 
-Desenvolvedor de automação. Escuto as áreas, tiro o trabalho repetitivo do caminho e uso IA para ir mais longe.
+Engenheiro de dados e automação. Escuto as áreas, busco o dado na fonte, automatizo o que se repete e uso IA para ir mais longe.
 
 **Portfólio completo: [mguerra-dev.github.io](https://mguerra-dev.github.io/)**
 
 ### Hoje
 
 Cuido das automações de um grupo de engenharia e construção. São 12 robôs em produção ligando o ERP, as planilhas e o e-mail de Financeiro, Departamento Pessoal, Orçamento e Obras. Tudo o que roda sozinho é monitorado e documentado.
+
+Não dependo de relatório exportado: leio o dado direto nas tabelas do ERP, cruzo com planilhas e portais e confiro o resultado contra o próprio sistema.
 
 Trabalho com agentes de IA todos os dias, com revisão, teste e a minha aprovação em cada etapa.
 
