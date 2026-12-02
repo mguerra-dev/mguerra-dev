@@ -1,104 +1,56 @@
-<div align="center">
+# Marcelo Guerra
 
-# Olá, eu sou o Marcelo 👋
+Desenvolvedor de automação. Escuto as áreas, tiro o trabalho repetitivo do caminho e uso IA para ir mais longe.
 
-**Desenvolvedor RPA · Python · Aprendendo Data Science**
+**Portfólio completo: [mguerra-dev.github.io](https://mguerra-dev.github.io/)**
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
-![Selenium](https://img.shields.io/badge/-Selenium-43B02A?style=flat&logo=selenium&logoColor=white)
-![Streamlit](https://img.shields.io/badge/-Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
-![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![SQLite](https://img.shields.io/badge/-SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
+### Hoje
 
-</div>
+Cuido das automações de um grupo de engenharia e construção. São 12 robôs em produção ligando o ERP, as planilhas e o e-mail de Financeiro, Departamento Pessoal, Orçamento e Obras. Tudo o que roda sozinho é monitorado e documentado.
 
----
+Trabalho com agentes de IA todos os dias, com revisão, teste e a minha aprovação em cada etapa.
 
-### Sobre mim
+### Antes
 
-Sou **Desenvolvedor RPA** no **CESUPE / TJMG**, onde projeto e mantenho robôs em Python para o sistema judicial de Minas Gerais — automações Selenium para o eProc e RUPE/JPE, aplicações desktop em CustomTkinter, dashboards web e integrações com APIs corporativas (Jira, Google Sheets, Supabase).
+Fui Desenvolvedor RPA no CESUPE, do Tribunal de Justiça de Minas Gerais. Lá criei o AURA, uma frota de robôs em Python e Selenium que opera o sistema processual do tribunal pelo navegador, em lote, com identidade visual própria. Também fiz o Bastão, o sistema que organiza a fila de atendimento da equipe.
 
-Atualmente em transição para **Data Science**, estudando do zero em sessões focadas pela manhã. Pandas, estatística e ML são o foco imediato; NLP aplicado a texto jurídico é a especialização natural no longo prazo.
+### Projetos
 
-### O que eu construo
+| Projeto | O que é | Onde ver |
+|---|---|---|
+| AURA | Robôs para o sistema processual do TJMG, do peticionamento à sessão de julgamento | código privado, descrito no [portfólio](https://mguerra-dev.github.io/#projetos) |
+| Site do IBDMar | Site do Instituto Brasileiro de Direito do Mar em quatro idiomas, com tradução e deploy automáticos | [homolog.ibdmar.org](https://homolog.ibdmar.org) |
+| Bastão | Gestão de fila e turnos de atendimento | [desktop](https://github.com/mguerra-dev/bastao-hml) · [web](https://github.com/mguerra-dev/bastao-web) · [backend](https://github.com/mguerra-dev/bastao-site) |
+| Automações da empresa | Fluxo de caixa que se preenche sozinho, painel de tarefas que lê o e-mail, painel de alíquotas de ISS, verificador de robôs | descritas no [portfólio](https://mguerra-dev.github.io/#projetos) |
 
-- **Robôs RPA** — Selenium + Python para eliminar trabalho repetitivo em sistemas judiciais (eProc, RUPE/JPE), com GUI, processamento em lote, pause/resume e logs auditáveis
-- **Ferramentas internas** — apps desktop (CustomTkinter) e web (Streamlit) em uso no dia a dia dos servidores
-- **Dashboards executivos** — métricas de entrega, aging e SLAs (Jira API + Google Sheets + frontend)
-- **Design system próprio** — AURA: paleta dark, tipografia consistente, identidade visual unificada nos robôs
+### Com o que eu trabalho
 
-### Stack
-
-**Linguagens:** Python · SQL · JavaScript  
-**Automação:** Selenium · PyAutoGUI · PyInstaller  
-**GUI:** CustomTkinter · Tkinter  
-**Web:** Streamlit · Tailwind CSS  
-**Dados:** Pandas · SQLite · Supabase  
-**Integrações:** Jira REST API · Google Sheets API · Google Apps Script
-
-### Projetos em destaque
-
-Veja os repositórios fixados abaixo. Os principais:
-
-- **AURA Suite** — robôs RPA para automação judicial, com design system próprio
-- **Bastão** — sistema de gestão de filas em Streamlit, em produção no TJMG
-- **Jira Analytics** — dashboards de aging e métricas executivas
-- **Análise de Cargos e Salários** — projeto de Data Science com pandas, storytelling de dados (em construção)
-
-### Estudando agora
-
-- `pandas` — fundamentos (CSV, `describe`, filtros condicionais, `groupby`, `sort_values`) aplicados a um projeto de portfólio: **análise de cargos e salários**, com foco em storytelling de dados
-- RAG, LLM e agentes aplicados a automação jurídica — direção de longo prazo, unindo RPA com NLP sobre texto processual
+**Automação:** n8n · Python · Selenium · Playwright  
+**Integrações:** TOTVS Protheus (REST) · Microsoft Graph · SharePoint · Google Sheets  
+**Aplicativos e web:** CustomTkinter · Streamlit · FastAPI · Next.js · WordPress · PHP  
+**IA:** Claude Code · agentes com etapas de revisão e teste  
+**Entrega:** GitHub Actions
 
 ### Contato
 
 - LinkedIn: [linkedin.com/in/marcelo-pena-guerra](https://www.linkedin.com/in/marcelo-pena-guerra)
-- Email: guerramarcelopena@gmail.com
+- E-mail: guerramarcelopena@gmail.com
 
 ---
 
 <details>
 <summary>English</summary>
 
-### About me
+### Today
 
-I'm an **RPA Developer** at **CESUPE / TJMG**, designing and maintaining Python robots for the judicial system of Minas Gerais — Selenium automations for eProc and RUPE/JPE, CustomTkinter desktop apps, web dashboards, and integrations with corporate APIs (Jira, Google Sheets, Supabase).
+I build automations for an engineering and construction group: 12 robots in production connecting the ERP, spreadsheets and e-mail for Finance, HR, Budgeting and Construction. Everything that runs on its own is monitored and documented.
 
-Currently transitioning to **Data Science**, studying from scratch in focused morning sessions. Pandas, statistics, and ML are the immediate focus; NLP applied to legal text is the natural long-term specialization.
+I work with AI agents every day, with review, testing and my own approval at each step.
 
-### What I build
+### Before
 
-- **RPA bots** — Selenium + Python to eliminate repetitive work in judicial systems (eProc, RUPE/JPE), with GUI, batch processing, pause/resume, and auditable logs
-- **Internal tools** — desktop apps (CustomTkinter) and web apps (Streamlit) used daily by court staff
-- **Executive dashboards** — delivery metrics, aging, and SLAs (Jira API + Google Sheets + frontend)
-- **In-house design system** — AURA: dark palette, consistent typography, unified identity across robots
+RPA Developer at CESUPE, Minas Gerais Court of Justice (TJMG). I created AURA, a fleet of Python and Selenium robots that operate the court's case system in batches, with its own visual identity, and Bastão, the system that organizes the team's service queue.
 
-### Stack
-
-**Languages:** Python · SQL · JavaScript  
-**Automation:** Selenium · PyAutoGUI · PyInstaller  
-**GUI:** CustomTkinter · Tkinter  
-**Web:** Streamlit · Tailwind CSS  
-**Data:** Pandas · SQLite · Supabase  
-**Integrations:** Jira REST API · Google Sheets API · Google Apps Script
-
-### Featured projects
-
-Check the pinned repositories below. The main ones:
-
-- **AURA Suite** — RPA robots for judicial automation, with an in-house design system
-- **Bastão** — queue management system in Streamlit, in production at TJMG
-- **Jira Analytics** — aging dashboards and executive metrics
-- **Salary & Job-Title Analysis** — Data Science project with pandas, data storytelling (in progress)
-
-### Currently learning
-
-- `pandas` — fundamentals (CSVs, `describe`, conditional filtering, `groupby`, `sort_values`) applied to a portfolio project: **salary & job-title analysis**, focused on data storytelling
-- RAG, LLM, and agents applied to legal automation — long-term direction, combining RPA with NLP over case text
-
-### Contact
-
-- LinkedIn: [linkedin.com/in/marcelo-pena-guerra](https://www.linkedin.com/in/marcelo-pena-guerra)
-- Email: guerramarcelopena@gmail.com
+Full portfolio (in Portuguese): [mguerra-dev.github.io](https://mguerra-dev.github.io/)
 
 </details>
