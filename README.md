@@ -14,13 +14,13 @@ Trabalho com agentes de IA todos os dias, com revisão, teste e a minha aprovaç
 
 ### Antes
 
-Fui Desenvolvedor RPA no CESUPE, do Tribunal de Justiça de Minas Gerais. Lá criei o AURA, uma frota de robôs em Python e Selenium que opera o sistema processual do tribunal pelo navegador, em lote, com identidade visual própria. Também fiz o Bastão, o sistema que organiza a fila de atendimento da equipe.
+Fui Desenvolvedor RPA no CESUPE, do Tribunal de Justiça de Minas Gerais. Lá criei o AURA, uma frota de robôs em Python e Selenium que homologa cada versão nova do sistema processual do tribunal: eles percorrem o fluxo pelo navegador, em lote, com identidade visual própria. Também fiz o Bastão, o sistema que organiza a fila de atendimento da equipe.
 
 ### Projetos
 
 | Projeto | O que é | Onde ver |
 |---|---|---|
-| AURA | Robôs para o sistema processual do TJMG, do peticionamento à sessão de julgamento | código privado, descrito no [portfólio](https://mguerra-dev.github.io/#projetos) |
+| AURA | Robôs que homologam as versões do sistema processual do TJMG, do peticionamento à sessão de julgamento | código privado, descrito no [portfólio](https://mguerra-dev.github.io/#projetos) |
 | Site do IBDMar | Site do Instituto Brasileiro de Direito do Mar em quatro idiomas, com tradução e deploy automáticos | [homolog.ibdmar.org](https://homolog.ibdmar.org) |
 | Bastão | Gestão de fila e turnos de atendimento | [desktop](https://github.com/mguerra-dev/bastao-hml) · [web](https://github.com/mguerra-dev/bastao-web) · [backend](https://github.com/mguerra-dev/bastao-site) |
 | Automações da empresa | Fluxo de caixa que se preenche sozinho, painel de tarefas que lê o e-mail, painel de alíquotas de ISS, verificador de robôs | descritas no [portfólio](https://mguerra-dev.github.io/#projetos) |
@@ -51,7 +51,7 @@ I work with AI agents every day, with review, testing and my own approval at eac
 
 ### Before
 
-RPA Developer at CESUPE, Minas Gerais Court of Justice (TJMG). I created AURA, a fleet of Python and Selenium robots that operate the court's case system in batches, with its own visual identity, and Bastão, the system that organizes the team's service queue.
+RPA Developer at CESUPE, Minas Gerais Court of Justice (TJMG). I created AURA, a fleet of Python and Selenium robots that run acceptance tests on each new version of the court's case system, in batches, with its own visual identity, and Bastão, the system that organizes the team's service queue.
 
 Full portfolio (in Portuguese): [mguerra-dev.github.io](https://mguerra-dev.github.io/)
 
